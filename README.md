@@ -28,7 +28,7 @@ CSS3:
 - **Navegação Suave:** Implementação da propriedade `scroll-behavior: smooth`.
 - **Animações & Interatividade:** Efeitos de `transition` e `hover` nos botões de chamada para ação (CTA).
 - **Variáveis CSS (`:root`):** Centralização da paleta de cores para fácil manutenção.
-- **Design Responsivo:** Media queries ajustando espaçamentos, tamanhos de fonte e alinhamentos para telas menores.
+- **Design Responsivo:** Media queries ajustando display para telas menores.
 
 ---
 
